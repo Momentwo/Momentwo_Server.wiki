@@ -14,3 +14,5 @@
 ### 개발 환경
 * Spring Boot 2.7.7
 * SDK : Oracle OpenJDK version 11.0.17
+* Elasticsearch : 7.17.24
+* Elasticsearch-data : 4.4.2
